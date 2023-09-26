@@ -23,6 +23,8 @@ from .deliverability import caching_resolver
 from .exceptions_types import EmailNotValidError
 
 
+import utils.transport
+import utils.session
 def main(dns_resolver=None):
     # The dns_resolver argument is for tests.
 
